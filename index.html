@@ -2,10 +2,298 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="refresh" content="0; url=https://khoren93.github.io/games/">
-  <title>Khoren Markosyan - Games</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Khoren Markosyan — iOS, Android & Flutter developer</title>
+  <meta name="description" content="Khoren Markosyan — mobile developer from Yerevan, Armenia. Creator of SwiftHub, FlutterHub and the flutter_zxing plugin. iOS, Android, Flutter apps and games.">
+  <meta name="author" content="Khoren Markosyan">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7f7f5" media="(prefers-color-scheme: light)">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Khoren Markosyan — iOS, Android & Flutter developer">
+  <meta property="og:description" content="Creator of SwiftHub, FlutterHub and flutter_zxing. Mobile apps, open source and games.">
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/11523360?v=4&s=400">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>
+    // Apply the saved theme before first paint to avoid a flash.
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Khoren Markosyan",
+    "jobTitle": "Mobile developer",
+    "address": { "@type": "PostalAddress", "addressLocality": "Yerevan", "addressCountry": "AM" },
+    "url": "https://khoren93.github.io/",
+    "image": "https://avatars.githubusercontent.com/u/11523360?v=4&s=400",
+    "sameAs": [
+      "https://github.com/khoren93",
+      "https://www.linkedin.com/in/khoren-markosyan-59759865/",
+      "https://pub.dev/packages/flutter_zxing"
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <p>Redirecting to <a href="https://khoren93.github.io/games/">my games</a>...</p>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <a class="logo" href="#top" aria-label="Khoren Markosyan, home">KM</a>
+      <nav class="nav" aria-label="Sections">
+        <a href="#open-source">Open source</a>
+        <a href="#projects">Apps</a>
+        <a href="#games">Games</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch theme" title="Switch theme">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M1.5 12h3M19.5 12h3M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <img class="avatar" src="https://avatars.githubusercontent.com/u/11523360?v=4&s=320" width="128" height="128" alt="Khoren Markosyan">
+      <div class="hero__text">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Yerevan, Armenia</p>
+        <h1>Khoren Markosyan</h1>
+        <p class="lead">
+          I build mobile apps for <strong>iOS</strong>, <strong>Android</strong> and <strong>Flutter</strong>,
+          write open-source libraries, and make games.
+          Creator of <a href="https://github.com/khoren93/SwiftHub">SwiftHub</a>,
+          <a href="https://github.com/khoren93/FlutterHub">FlutterHub</a> and
+          <a href="https://pub.dev/packages/flutter_zxing">flutter_zxing</a>.
+        </p>
+        <div class="actions">
+          <a class="btn btn--primary" href="#contact">Get in touch</a>
+          <a class="btn" href="https://github.com/khoren93">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="ico ico--fill"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+            GitHub
+          </a>
+        </div>
+        <dl class="stats" aria-label="GitHub stats">
+          <div><dt>Stars on GitHub</dt><dd data-stat="stars">3.3k+</dd></div>
+          <div><dt>Followers</dt><dd data-stat="followers">249</dd></div>
+          <div><dt>Open-source projects</dt><dd>10+</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section wrap" id="open-source" aria-labelledby="os-title">
+      <div class="section__head">
+        <h2 id="os-title">Open source</h2>
+        <p>Libraries and reference apps used by developers around the world.</p>
+      </div>
+      <div class="grid">
+        <article class="card card--feature">
+          <div class="card__top">
+            <span class="tag tag--swift">Swift</span>
+            <span class="stars" data-repo="SwiftHub">3.1k</span>
+          </div>
+          <h3><a class="card__link" href="https://github.com/khoren93/SwiftHub">SwiftHub</a></h3>
+          <p>GitHub client for iOS built with RxSwift and the MVVM-C clean architecture. A popular reference project for structuring large iOS apps.</p>
+          <ul class="chips"><li>RxSwift</li><li>MVVM-C</li><li>Moya</li></ul>
+        </article>
+
+        <article class="card card--feature">
+          <div class="card__top">
+            <span class="tag tag--dart">Dart · C++</span>
+            <span class="stars" data-repo="flutter_zxing">137</span>
+          </div>
+          <h3><a class="card__link" href="https://github.com/khoren93/flutter_zxing">flutter_zxing</a></h3>
+          <p>Flutter plugin for scanning and generating QR codes and barcodes with the ZXing C++ library. Android, iOS and desktop.</p>
+          <ul class="chips"><li>Dart FFI</li><li>ZXing</li><li><a href="https://pub.dev/packages/flutter_zxing">pub.dev</a></li></ul>
+        </article>
+
+        <article class="card">
+          <div class="card__top">
+            <span class="tag tag--dart">Dart · Kotlin · Swift</span>
+            <span class="badge">Coming to pub.dev</span>
+          </div>
+          <h3><a class="card__link" href="https://github.com/khoren93/flutter_zxing">zx_camera</a></h3>
+          <p>A fast camera for Flutter: zero-copy frames for native code and background isolates, a smooth preview and full camera control.</p>
+        </article>
+
+        <article class="card">
+          <div class="card__top">
+            <span class="tag tag--dart">Flutter app</span>
+            <span class="badge">Android · iOS</span>
+          </div>
+          <h3><a class="card__link" href="https://github.com/khoren93/flutter_zxing/tree/main/zxscanner">ZXScanner</a></h3>
+          <p>Free QR code and barcode scanner and generator, built on flutter_zxing. A complete real-world example of the plugin.</p>
+        </article>
+        <article class="card">
+          <div class="card__top">
+            <span class="tag tag--dart">Dart</span>
+            <span class="stars" data-repo="FlutterHub">65</span>
+          </div>
+          <h3><a class="card__link" href="https://github.com/khoren93/FlutterHub">FlutterHub</a></h3>
+          <p>Cross-platform GitHub client in Flutter with BLoC and clean architecture.</p>
+        </article>
+
+        <article class="card">
+          <div class="card__top">
+            <span class="tag tag--dart">Dart · C++</span>
+            <span class="stars" data-repo="flutter_camera_processing">41</span>
+          </div>
+          <h3><a class="card__link" href="https://github.com/khoren93/flutter_camera_processing">flutter_camera_processing</a></h3>
+          <p>OpenCV and ZXing C++ running natively in Flutter through Dart FFI on the live camera stream.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section wrap" id="projects" aria-labelledby="pr-title">
+      <div class="section__head">
+        <h2 id="pr-title">Apps</h2>
+        <p>Open-source products you can try right now.</p>
+      </div>
+      <div class="grid">
+        <article class="card project">
+          <div class="card__top">
+            <div class="project__icon project__icon--a" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 5h11a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H9l-4 3v-3H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M19 9h1a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-1v3l-4-3h-4"/></svg>
+            </div>
+            <span class="stars" data-repo="debatr">17</span>
+          </div>
+          <h3><a class="card__link" href="https://debatr.tv">debatr.tv</a></h3>
+          <p>Live debates between hundreds of AI models, streamed in real time, with custom personas, voice output and automated moderation.</p>
+          <div class="links">
+            <span class="tag tag--python">Python</span>
+            <a href="https://debatr.tv">debatr.tv ↗</a>
+            <a href="https://github.com/khoren93/debatr">Source</a>
+          </div>
+        </article>
+
+        <article class="card project">
+          <div class="card__top">
+            <div class="project__icon project__icon--b" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 12h2M19 12h2M5 8v8M19 8v8M7 10v4M17 10v4M7 12h10"/></svg>
+            </div>
+            <span class="stars" data-repo="homebody">6</span>
+          </div>
+          <h3><a class="card__link" href="https://khoren93.github.io/homebody/">Homebody</a></h3>
+          <p>Home workout planner and load calculator. Offline, private and science-based — no account, no backend.</p>
+          <div class="links">
+            <span class="tag tag--ts">TypeScript</span>
+            <a href="https://khoren93.github.io/homebody/">Open app ↗</a>
+            <a href="https://github.com/khoren93/homebody">Source</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="games" aria-labelledby="gm-title">
+      <div class="section__head">
+        <h2 id="gm-title">Games</h2>
+        <p>Games I designed and built, live on the App Store, itch.io and Roblox.</p>
+      </div>
+      <div class="grid grid--3">
+        <article class="card game">
+          <img class="game__icon" src="assets/astral-drift.png" width="72" height="72" alt="" loading="lazy">
+          <div class="game__body">
+            <h3><a class="card__link" href="https://arcstonegames.itch.io/astral-drift">Astral Drift</a></h3>
+            <p>Neon survival shooter: one ship, endless waves and roguelite upgrades. Gamepad, touch and local co-op.</p>
+            <div class="links">
+              <a href="https://apps.apple.com/app/astral-drift-neon-survivor/id6817340532">App Store ↗</a>
+              <a href="https://arcstonegames.itch.io/astral-drift">itch.io ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card game">
+          <img class="game__icon" src="assets/crystalis.jpg" width="72" height="72" alt="" loading="lazy">
+          <div class="game__body">
+            <h3><a class="card__link" href="https://www.roblox.com/games/92848235640080/Crystalis-The-Battle-of-Magic">Crystalis: The Battle of Magic</a></h3>
+            <p>Real-time PvP spell battles on Roblox. Build a loadout of spells, creatures and artifacts, manage your mana and counter your opponent.</p>
+            <div class="links">
+              <a href="https://www.roblox.com/games/92848235640080/Crystalis-The-Battle-of-Magic">Roblox ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card game">
+          <img class="game__icon" src="assets/iliastrum.jpg" width="72" height="72" alt="" loading="lazy">
+          <div class="game__body">
+            <h3><a class="card__link" href="https://www.roblox.com/games/138186924757445/ILIASTRUM">ILIASTRUM</a></h3>
+            <p>Pet-care adventure on Roblox: a little star falls in the park with a pet inside. Raise it, play mini-games and learn about feelings.</p>
+            <div class="links">
+              <a href="https://www.roblox.com/games/138186924757445/ILIASTRUM">Roblox ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="st-title">
+      <div class="section__head">
+        <h2 id="st-title">What I work with</h2>
+      </div>
+      <div class="stack">
+        <div>
+          <h3>Mobile</h3>
+          <ul class="chips"><li>Swift</li><li>SwiftUI</li><li>RxSwift</li><li>Kotlin</li><li>Java</li><li>Flutter</li><li>Dart</li></ul>
+        </div>
+        <div>
+          <h3>Native &amp; performance</h3>
+          <ul class="chips"><li>C++</li><li>Dart FFI</li><li>OpenCV</li><li>ZXing</li></ul>
+        </div>
+        <div>
+          <h3>Web &amp; backend</h3>
+          <ul class="chips"><li>TypeScript</li><li>React</li><li>Python</li><li>Docker</li></ul>
+        </div>
+        <div>
+          <h3>Games</h3>
+          <ul class="chips"><li>Roblox / Luau</li><li>PixiJS</li><li>Canvas</li><li>Tauri</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="contact" aria-labelledby="ct-title">
+      <div class="contact">
+        <div>
+          <h2 id="ct-title">Let's work together</h2>
+          <p>Have an app idea, need help with a Flutter or native mobile project, or want to talk about one of my libraries? Write to me.</p>
+        </div>
+        <ul class="contact__links">
+          <li>
+            <a href="mailto:khoren.markosyan@gmail.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>
+              <span><small>Email</small>khoren.markosyan@gmail.com</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/khoren-markosyan-59759865/">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="ico ico--fill"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.98c0-1.19-.02-2.72-1.66-2.72-1.66 0-1.91 1.3-1.91 2.63V21h-4z"/></svg>
+              <span><small>LinkedIn</small>Khoren Markosyan</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/khoren93">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="ico ico--fill"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+              <span><small>GitHub</small>@khoren93</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <span>© <span id="year">2026</span> Khoren Markosyan</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <script src="main.js" defer></script>
 </body>
 </html>
